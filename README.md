@@ -19,6 +19,8 @@ Windows Defender and other antivirus programs often flag PyInstaller-packaged .e
 
 • Heuristic False Positives:Guilty by association, Hackers sometimes use PyInstaller for malicious scripts, so antivirus programs get overly cautious and block all files built with it.
 
+You can check my App's score on [virustotal.com](https://www.virustotal.com/gui/home/search)
+> App score Hash: f7de0d8586e994aada633ce3cc27596408c8d52f54a3a2bf6c4761863e51b782
 
 ---
 
