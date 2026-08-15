@@ -8,6 +8,15 @@ saved macros to global hotkeys.
 
 ---
 
+##Heads-up: 
+**Windows SmartScreen or antivirus sometimes flags freshly-built unsigned --onefile executables. That's a well-known false positive with PyInstaller, not anything in your code.**
+Windows Defender and other antivirus programs often flag PyInstaller-packaged .exe files as viruses due to a few common reasons:
+•Lack of Code Signing: No digital signature, Windows doesn't know who made the file, so it assumes it might be unsafe.
+•The Bootloader Mechanism: Self-extracting container, The EXE hides your Python code and files inside a wrapper and unpacks them when run, which is a trick that malware also uses.
+•Heuristic False Positives:Guilty by association, Hackers sometimes use PyInstaller for malicious scripts, so antivirus programs get overly cautious and block all files built with it.
+
+---
+
 ## 🚀 Getting started
 
 1. Download [**`PerpyMacro.exe`**](https://github.com/perpy08/PerpyMacroApp/releases).
