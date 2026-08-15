@@ -23,7 +23,8 @@ You can check my App's score on [virustotal.com](https://www.virustotal.com/gui/
 > App Hash: f7de0d8586e994aada633ce3cc27596408c8d52f54a3a2bf6c4761863e51b782
 
 
-If windows flags it, for the first boot just run it anyway.
+• If windows flags it, for the first boot just run it anyway.
+
 ---
 
 ## 🚀 Getting started
